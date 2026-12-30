@@ -1,0 +1,7 @@
+# Only sketches and the README go to GitHub (build cards and gift pages stay home)
+/*
+!/.gitignore
+!/README.md
+!/*/
+/*/*
+!/*/*.ino
